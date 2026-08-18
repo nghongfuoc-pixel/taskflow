@@ -7,6 +7,6 @@ services:
     startCommand: npm run start
     envVars:
       - key: DATABASE_URL
-        value: file:./prisma/dev.db
+        value: file:./dev.db
       - key: NODE_VERSION
         value: 20
